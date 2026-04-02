@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border: 1px solid #eaeaea;
+  padding-bottom: 20px;
+}
+
+.header-bar {
+  padding: 20px 30px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.everyday-logo {
+  font-size: 24px;
+}
+
+.logo-section h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Common Layout Settings for Rows */
+.grid-header-row,
+.habit-row,
+.new-habit-row {
+  display: flex;
+  width: 100%;
+}
+
+.habit-header-cell,
+.habit-name-cell,
+.add-form {
+  width: 220px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid #eaeaea;
+}
+
+.timeline-header,
+.timeline-cells {
+  display: flex;
+  flex-grow: 1;
+}
+
+.stats-header,
+.stats-cells {
+  width: 180px;
+  flex-shrink: 0;
+  display: flex;
+  border-left: 1px solid #eaeaea;
+}
+
+/* Header Specifics */
+.grid-header-row {
+  border-bottom: 1px solid #eaeaea;
+}
+
+.habit-header-cell {
+  padding: 0 30px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  letter-spacing: 1px;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  justify-content: space-between;
+}
+
+.nav-controls {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  margin-bottom: -2px; /* Slight alignment tweak */
+}
+
+.nav-btn {
+  background: white;
+  border: 1px solid #eaeaea;
+  border-radius: 4px;
+  color: #888;
+  cursor: pointer;
+  padding: 0px 6px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.nav-btn:hover {
+  background: #f8f9fa;
+  color: #333;
+}
+
+.today-btn {
+  font-size: 9px;
+  padding: 3px 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.date-cell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 10px;
+  min-width: 40px;
+}
+
+.today-highlight {
+  background-color: #2e8b57; /* Dark green matching reference */
+  color: white;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.today-highlight .month-name,
+.today-highlight .day-name {
+  color: rgba(255,255,255,0.9);
+}
+
+.month-name { font-size: 10px; text-transform: uppercase; color: #888; }
+.date-num { font-size: 14px; font-weight: 600; line-height: 1.1; }
+.day-name { font-size: 10px; text-transform: uppercase; color: #888; }
+
+.stat-title {
+  flex: 1;
+  text-align: center;
+  font-size: 10px;
+  color: #888;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+
+/* Habit Row Specifics */
+.habit-row {
+  height: 45px;
+}
+
+.habit-name-cell {
+  padding: 0 30px;
+  font-size: 13px;
+  color: #555;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.day-check-cell {
+  flex: 1;
+  cursor: pointer;
+  border-right: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  transition: opacity 0.2s;
+}
+
+.day-check-cell:hover {
+  opacity: 0.8;
+}
+
+/* Default state for uncompleted cells */
+.day-check-cell[style*="transparent"] {
+  background-color: #f7f9fa !important;
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.circle {
+  border: 2px solid;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stat.total-count {
+  color: #666;
+  font-weight: 400;
+}
+
+/* New Habit form */
+.new-habit-row {
+  height: 45px;
+  border-top: 1px solid #eaeaea;
+}
+
+.add-form {
+  padding: 0 10px 0 30px;
+}
+
+.add-form input {
+  border: none;
+  width: 100%;
+  font-size: 13px;
+  color: #555;
+  background: transparent;
+  outline: none;
+}
+
+.add-form input::placeholder {
+  color: #aaa;
+}
+
+.bottom-border-filler {
+  flex: 1;
+}
